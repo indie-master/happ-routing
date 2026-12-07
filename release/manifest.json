@@ -9,13 +9,13 @@
       "size": 2283010
     }
   },
-  "lastUpdated": "1796560103",
+  "lastUpdated": "1796652289",
   "sources": {
-    "Loyalsoldier/geoip": "e744788b28f8b4feeac85cee869d4e4975a8209d",
+    "Loyalsoldier/geoip": "879efbf6bdeff1068b3cb265811336f754c7f387",
     "blackmatrix7/ios_rule_script": "0b6897dc17e0c513d25449c935a9694818e32f0c",
     "hydraponique/roscomvpn-geoip": "4d1d59f78ff14d3e8d098e136fafb30a65ae8d44",
     "hydraponique/roscomvpn-geosite": "aa059fc6ac00fa381d474896c7e959873d9bdc59",
     "v2fly/domain-list-community": "3b638b55da25c985a89e9e00fe124030dea87eab"
   },
-  "tag": "20261206122823"
+  "tag": "20261207140449"
 }
