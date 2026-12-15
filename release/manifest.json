@@ -1,21 +1,21 @@
 {
   "files": {
     "geoip.dat": {
-      "sha256": "e9b91360468fc0e99a2b9116f23a6b6c15655f8234bde0bd61764583f1b7506a",
-      "size": 439761
+      "sha256": "0389a046246cb901a51634a3d1c45f43c847c9d91d998fb482b6a6b36ab51ddd",
+      "size": 440231
     },
     "geosite.dat": {
-      "sha256": "37660401db1eaf2f97f3ee9a322088f6720c055c50d589de37dda7ffc171ad33",
-      "size": 2284171
+      "sha256": "7349e4bc06c086303bc6074a2b1c579079d5f7532a7f21effd991462ecb2519a",
+      "size": 2284650
     }
   },
-  "lastUpdated": "1797278181",
+  "lastUpdated": "1797378178",
   "sources": {
     "Loyalsoldier/geoip": "e1c7dda900c2b269dfc40cf5f37ab83ee59614b8",
     "blackmatrix7/ios_rule_script": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-    "hydraponique/roscomvpn-geoip": "8fc5ca71026cb68869d4b70eb07294b8ecf70a3a",
+    "hydraponique/roscomvpn-geoip": "314ba702036c171e640695266b5be14021006427",
     "hydraponique/roscomvpn-geosite": "aa059fc6ac00fa381d474896c7e959873d9bdc59",
-    "v2fly/domain-list-community": "de0da556efcedcde5a4f8e8499207418de689981"
+    "v2fly/domain-list-community": "ed62611d7bee44136a630e233c29e4cd07cf155c"
   },
-  "tag": "20261214195621"
+  "tag": "20261215234258"
 }
